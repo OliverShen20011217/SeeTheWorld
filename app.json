@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "ViewtheWorld",
+    "slug": "view-the-world",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "scheme": "viewtheworld",
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "ViewtheWorld 使用相机在设备端识别昆虫。实时视频不会上传。"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "允许 ViewtheWorld 选择已有昆虫照片进行识别。"
+        }
+      ]
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.viewtheworld.insectcamera"
+    },
+    "android": {
+      "package": "com.viewtheworld.insectcamera"
+    }
+  }
+}
